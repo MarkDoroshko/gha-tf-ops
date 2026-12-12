@@ -1,0 +1,5 @@
+services:
+  site:
+    image: ${IMAGE:?set IMAGE}
+    ports:
+      - "127.0.0.1:18080:80"

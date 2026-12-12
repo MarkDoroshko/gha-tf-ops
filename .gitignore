@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+site/public-out/
+playwright-report/
+test-results/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
